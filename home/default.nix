@@ -5,11 +5,11 @@
   inputs,
   ...
 }:
-
 let
   system = pkgs.stdenv.hostPlatform.system;
 in
 {
+  programs.home-manager.enable = true;
   home = {
     username = "sai";
     homeDirectory = "/home/sai";
@@ -26,15 +26,8 @@ in
       slurp
       satty
       pipes
-      adw-gtk3
-      nwg-look
       fastfetch
-      # wineWow64Packages.full
-      # winetricks
-      # quaternion
-      thunar
-      element-desktop
-      telegram-desktop
+      nautilus
       papirus-icon-theme
       qt6Packages.qt6ct
       kdePackages.okular
@@ -42,12 +35,9 @@ in
     ];
   };
 
-  programs.home-manager.enable = true;
-
   imports = [
     ./xdg
     ./programs/core
     ./programs/applications
-    ./service/quickshell
   ];
 }

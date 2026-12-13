@@ -8,4 +8,5 @@
     ./zathura.nix
     ./network/vesktop.nix
   ];
+
 }

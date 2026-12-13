@@ -10,13 +10,10 @@
     ./hardware-configuration.nix
     ./programs
     ./pkgs.nix
+    ./boot.nix
     ./networking.nix
     ./services.nix
   ];
-
-  # Use the systemd-boot EFI boot loader.
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
 
   users.users.sai = {
     isNormalUser = true;
@@ -25,6 +22,14 @@
     packages = with pkgs; [
       tree
     ];
+  };
+
+  time.timeZone = "Asia/Dhaka";
+  nixpkgs.config.allowUnfree = true;
+
+  system = {
+    # nixos.codeName = "Zokor";
+    stateVersion = "26.05";
   };
 
   systemd = {
@@ -38,9 +43,6 @@
     gc.automatic = true;
     optimise.automatic = true;
     settings = {
-      # access-tokens = [
-      #   "github.com=!include ${config.age.secrets.flake-token.path}"
-      # ];
       allow-dirty = true;
       allow-dirty-locks = false;
       allowed-users = [
@@ -74,9 +76,4 @@
     i2c.enable = true;
   };
 
-  nixpkgs.config.allowUnfree = true;
-
-  time.timeZone = "Asia/Dhaka";
-
-  system.stateVersion = "26.05";
 }

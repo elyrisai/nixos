@@ -1,10 +1,11 @@
 { inputs, ... }:
 {
   imports = [
-    inputs.noctalia.homeModules.default
+    inputs.noctalia.nixosModules.default
   ];
 
   programs.noctalia = {
     enable = true;
+    recommendedServices.enable = true;
   };
 }

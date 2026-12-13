@@ -3,7 +3,7 @@
 {
   imports = [
     ./cli
-    # ./editor
+    ./editor
     ./browser/zen.nix
     # ./browser/brave.nix
     # ./browser/zenTwilight.nix

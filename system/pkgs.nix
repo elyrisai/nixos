@@ -10,7 +10,7 @@ let
     gcc
     gdb
     lua
-    nasm # just for test :)
+    nasm
     nixfmt
     lldb
     cmake
@@ -38,7 +38,6 @@ let
     libnotify
     bibata-cursors
     mpv-handler # mpv external-url handler
-    mtpfs
     libmtp
     ffmpeg
     mediainfo
@@ -72,7 +71,7 @@ let
   ];
 
   common_pkgs = with pkgs; [
-    quickshell
+    # quickshell
   ];
 in
 {

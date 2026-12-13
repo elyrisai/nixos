@@ -1,7 +1,7 @@
 { inputs, pkgs, ... }:
 {
   imports = [
-    inputs.zen.homeModules.beta
+    inputs.zen-browser.homeModules.beta
     ./profileDefault.nix
     ./keymaps.nix
     ./profileSeco.nix

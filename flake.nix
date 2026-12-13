@@ -42,11 +42,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprland.url = "github:hyprwm/Hyprland/453d96e92739a2a0b865cf9166d48ba14ec14b7b";
-    gloview = {
-      url = "github:fedsfarm/gloview";
-      inputs.hyprland.follows = "hyprland";
-    };
+    hyprland.url = "github:hyprwm/Hyprland/11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947"; # 0.57
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -54,7 +50,7 @@
     };
 
     hosts = {
-      url = "github:StevenBlack/hosts";
+      url = "github:elyrisai/hosts";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -64,16 +60,18 @@
     # };
 
     noctalia = {
-      url = "github:noctalia-dev/noctalia/c7abdb8e72b1a80bd6f1d8e096b0a93eeb0b32ff";
+      url = "github:elyrisai/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    qylock.url = "github:Darkkal44/qylock";
+    luciole.url = "github:elyrisai/luciole";
+
+    qylock.url = "github:elyrisai/qylock";
 
     # brave.url = "github:Daniel-42-z/brave-origin-flake";
 
-    zen = {
-      url = "github:voidwalter/zen-browser-flake/main";
+    zen-browser = {
+      url = "github:elyrisai/zen-browser-flake/";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         home-manager.follows = "home-manager";

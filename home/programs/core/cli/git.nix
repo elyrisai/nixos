@@ -48,6 +48,7 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
+    # startAgent = true;
     settings = {
       "*" = {
         ForwardAgent = false;
@@ -64,6 +65,7 @@
 
       "github.com" = {
         hostname = "github.com";
+        AddKeysToAgent = true;
         user = "git";
         identityFile = "~/.ssh/signgit";
         identitiesOnly = true;
@@ -71,6 +73,16 @@
 
       "codeberg.org" = {
         hostname = "codeberg.org";
+        AddKeysToAgent = true;
+        user = "git";
+        identityFile = "~/.ssh/signgit";
+        identitiesOnly = true;
+      };
+
+      "localhost-forgejo" = {
+        hostname = "localhost";
+        AddKeysToAgent = true;
+        port = 2200;
         user = "git";
         identityFile = "~/.ssh/signgit";
         identitiesOnly = true;
