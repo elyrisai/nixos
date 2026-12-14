@@ -7,11 +7,11 @@
     # ./neovim.nix
     ./docker.nix
     ./hyprland.nix
+    ./noctalia.nix
     # ./container.nix
   ];
 
   programs = {
-    # luciole.enable = true;
     appimage.enable = true;
     dconf.enable = true;
     # firefox.enable = true;

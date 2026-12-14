@@ -6,7 +6,6 @@
 # jq -c '.shortcuts[] | {id, key, keycode, action}' ~/.config/zen/default/zen-keyboard-shortcuts.json | fzf
 {
   programs.zen-browser.profiles.default = {
-    keyboardShortcutsVersion = 20;
     keyboardShortcuts = [
       # --- Zen Specific Features ---
 
