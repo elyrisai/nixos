@@ -4,8 +4,10 @@
     ./xdg.nix
     # ./zsh.nix
     ./fonts.nix
+    ./steam.nix
     # ./neovim.nix
     ./docker.nix
+    ./quickshell.nix
     ./hyprland.nix
     ./noctalia.nix
     # ./container.nix

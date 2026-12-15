@@ -41,11 +41,14 @@ let
     libmtp
     ffmpeg
     mediainfo
+    socat
+    imagemagick
     fontpreview
     ffmpegthumbnailer
     gpu-screen-recorder
     gnupg
     openssl
+    networkmanager
     networkmanagerapplet
   ];
 
@@ -72,6 +75,13 @@ let
 
   common_pkgs = with pkgs; [
     # quickshell
+    libnotify
+    wl-clipboard
+    cliphist
+    brightnessctl
+    playerctl
+    bluez
+    bluez-tools
   ];
 in
 {

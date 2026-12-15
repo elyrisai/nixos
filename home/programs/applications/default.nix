@@ -11,7 +11,7 @@
     ./wofi.nix
     ./imv_mpv.nix
     ./zathura.nix
-    ./network/vesktop.nix
+    # ./network/vesktop.nix
     inputs.luciole.homeModules.default
   ];
 

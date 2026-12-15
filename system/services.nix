@@ -58,5 +58,9 @@
     #   packages = pkgs.hyprpolkitagent;
     # };
 
+    xserver = {
+      videoDrivers = [ "amdgpu" ];
+    };
+
   };
 }

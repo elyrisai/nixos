@@ -26,9 +26,9 @@ This configuration is intended for my personal use. Feel free to take inspiratio
 
 ### credits
 
-[nixwebring](nixweb.ring) - tons of configuration examples from nix nerds
-[fufexan](fufexan.net) and [raf](notashelf.dev) - stole lot of configs at the begining
-[nix forum](https://discourse.nixos.org/) - for debugging errors 
-[mynixos](https://mynixos.com/) - cool documentaion
+- [nixwebring](nixweb.ring) - tons of configuration examples from nix nerds
+- [fufexan](fufexan.net) and [raf](notashelf.dev) - stole lot of configs at the begining
+- [nix forum](https://discourse.nixos.org/) - for debugging errors 
+- [mynixos](https://mynixos.com/) - cool documentaion
 
 
