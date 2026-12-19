@@ -4,10 +4,6 @@ let
   inherit (pkgs.stdenv.hostPlatform) system;
 in
 {
-  imports = [
-    inputs.hyprland.nixosModules.default
-  ];
-
   environment.pathsToLink = [ "/share/icons" ];
 
   environment.systemPackages = with pkgs; [
@@ -22,7 +18,10 @@ in
     hyprland = {
       enable = true;
       withUWSM = true;
-      # plugins = [ ];
+      # plugins = [
+      #   inputs.gloview.packages.${pkgs.stdenv.hostPlatform.system}.gloview
+      #   inputs.hyprliquid.packages.${pkgs.stdenv.hostPlatform.system}.default
+      # ];
       package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
       portalPackage =
         inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;

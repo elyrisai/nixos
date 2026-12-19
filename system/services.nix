@@ -7,7 +7,7 @@
 
 {
   services = {
-    # blueman.enable = true;
+    blueman.enable = true;
     dbus = {
       enable = true;
       implementation = "broker";

@@ -28,6 +28,7 @@ let
     p7zip
     ncdu
     nix-du
+    usbutils
     cliphist # clipboard
     wl-clipboard # clip utils
     ddcutil # brightness

@@ -42,7 +42,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprland.url = "github:hyprwm/Hyprland/11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947"; # 0.57
+    hyprland.url = "github:elyrisai/Hyprland/f076bd91896d0b268d671c9160e5c2ca9a34c09c";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -60,7 +60,7 @@
     # };
 
     noctalia = {
-      url = "github:elyrisai/noctalia";
+      url = "github:elyrisai/noctalia/latest";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
