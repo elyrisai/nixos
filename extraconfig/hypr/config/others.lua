@@ -1,3 +1,7 @@
+---- ENVIRONMENT VARIABLES ----
+hl.env("XCURSOR_SIZE", "20")
+hl.env("HYPRCURSOR_SIZE", "20")
+
 ----  MISC  ----
 hl.config({
 	misc = {
@@ -17,7 +21,7 @@ hl.config({
 		kb_layout = "us,bd",
 		kb_variant = ",probhat",
 		kb_model = "",
-		kb_options = "caps:swapescape",
+		-- kb_options = "caps:swapescape",
 		kb_rules = "",
 		numlock_by_default = false,
 		follow_mouse = 1,
@@ -65,10 +69,3 @@ hl.monitor({
 	position = "0x0",
 	scale = 1,
 })
-
----- AUTOSTART ----
-hl.on("hyprland.start", function()
-	hl.exec_cmd("hyprctl setcursor Bibata-Modern-Ice 20")
-	hl.exec_cmd("qs -c overview")
-	hl.exec_cmd("nm-applet")
-end)
