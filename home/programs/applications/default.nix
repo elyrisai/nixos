@@ -1,7 +1,5 @@
 {
   config,
-  inputs,
-  pkgs,
   ...
 }:
 
@@ -11,17 +9,9 @@
     ./wofi.nix
     ./imv_mpv.nix
     ./zathura.nix
+    ./luciole.nix
+    ./spicetify.nix
     # ./network/vesktop.nix
-    inputs.luciole.homeModules.default
   ];
 
-  programs.luciole = {
-    enable = true;
-    # settings = {
-    #   browser = {
-    #     view_mode = "grid";
-    #     show_hidden = false;
-    #   };
-    # };
-  };
 }

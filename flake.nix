@@ -43,6 +43,11 @@
     };
 
     hyprland.url = "github:elyrisai/Hyprland/f076bd91896d0b268d671c9160e5c2ca9a34c09c";
+    hyprliquid.url = "github:zaregototsukai/hyprliquid";
+    gloview = {
+      url = "github:fedsfarm/gloview";
+      inputs.hyprland.follows = "hyprland";
+    };
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -65,7 +70,7 @@
     };
 
     luciole.url = "github:elyrisai/luciole";
-
+    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
     qylock.url = "github:elyrisai/qylock";
 
     # brave.url = "github:Daniel-42-z/brave-origin-flake";

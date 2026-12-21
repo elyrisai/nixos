@@ -1,6 +1,13 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
-  wayland.windowManager.hyprland.plugins = [
-    (pkgs.callPackage ./plugin.nix { })
-  ];
+  imports = [ inputs.hyprliquid.homeManagerModules.default ];
+
+  wayland.windowManager.hyprland = {
+    enable = true;
+    package = null;
+    portalPackage = null;
+    systemd.enable = false;
+    hyprliquid.enable = true;
+    # plugins = [ inputs.gloview.packages.${pkgs.system}.gloview ];
+  };
 }
