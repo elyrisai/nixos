@@ -4,7 +4,7 @@
     ./xdg.nix
     # ./zsh.nix
     ./fonts.nix
-    ./steam.nix
+    # ./steam.nix
     # ./neovim.nix
     ./docker.nix
     ./quickshell.nix

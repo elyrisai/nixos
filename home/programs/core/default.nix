@@ -4,7 +4,7 @@
   imports = [
     ./cli
     ./editor
-    ./hyprland
+    # ./hyprland
     ./browser/zen.nix
     # ./browser/brave.nix
     # ./browser/zenTwilight.nix
