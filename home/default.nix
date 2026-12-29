@@ -37,6 +37,7 @@ in
 
   imports = [
     ./xdg
+    ./service
     ./programs/core
     ./programs/applications
   ];
