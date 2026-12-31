@@ -18,7 +18,7 @@
       nixosConfigurations.nix = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs system; };
         modules = [
-          ./system/configuration.nix
+          ./system
           inputs.hosts.nixosModule
           # nur.modules.nixos.default
           inputs.qylock.nixosModules.default
@@ -36,6 +36,11 @@
 
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-unstable";
+
+    degoog = {
+      url = "github:degoog-org/degoog";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     firefox-addons = {
       url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";

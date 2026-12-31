@@ -7,6 +7,7 @@
     # ./steam.nix
     # ./neovim.nix
     ./docker.nix
+    # ./degoog.nix
     ./hyprland.nix
     ./noctalia.nix
     # ./container.nix
@@ -17,6 +18,12 @@
     dconf.enable = true;
     # firefox.enable = true;
     zsh.enable = true;
+    programs.nh = {
+      enable = true;
+      clean.enable = true;
+      clean.extraArgs = "--keep-since 4d --keep 3";
+      flake = "/home/user/my-nixos-config"; # sets NH_OS_FLAKE variable for you
+    };
     direnv = {
       enable = true;
       nix-direnv.enable = true;
