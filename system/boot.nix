@@ -1,4 +1,10 @@
-{ config, pkgs, ... }: {
+{
+  lib,
+  config,
+  pkgs,
+  ...
+}:
+{
 
   boot = {
     initrd.supportedFilesystems = [ "ext4" ];

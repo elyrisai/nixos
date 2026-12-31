@@ -71,6 +71,14 @@
         identitiesOnly = true;
       };
 
+      "github-void" = {
+        hostname = "github.com";
+        AddKeysToAgent = true;
+        user = "git";
+        identityFile = "~/.ssh/github-void";
+        identitiesOnly = true;
+      };
+
       "codeberg.org" = {
         hostname = "codeberg.org";
         AddKeysToAgent = true;

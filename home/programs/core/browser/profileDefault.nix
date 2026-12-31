@@ -12,11 +12,22 @@ in
       "zen.welcome-screen.seen" = true;
     };
 
-    extensions.packages = with firefox-addons; [
-      ublock-origin
-      bitwarden
-      darkreader
-    ];
+    extensions = {
+      packages = with firefox-addons; [
+        ublock-origin
+        bitwarden
+        darkreader
+      ];
+    };
+    settings."uBlock0@raymondhill.net".settings = {
+      selectedFilterLists = [
+        "ublock-filters"
+        "ublock-badware"
+        "ublock-privacy"
+        "ublock-unbreak"
+        "ublock-quick-fixes"
+      ];
+    };
 
     sine = {
       enable = true;

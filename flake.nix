@@ -37,11 +37,6 @@
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-unstable";
 
-    degoog = {
-      url = "github:degoog-org/degoog";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     firefox-addons = {
       url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
       inputs.nixpkgs.follows = "nixpkgs";
