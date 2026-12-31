@@ -9,6 +9,6 @@
     ./tmux.nix
     ./shell.nix
     ./zsh.nix
-    ./fetch/fastfetch.nix
+    ./fastfetch
   ];
 }
